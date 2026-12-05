@@ -1,78 +1,78 @@
 {
-  "updated": "2026-12-04T21:06:44.135536+00:00",
-  "total_indexed": 42163,
+  "updated": "2026-12-05T08:16:36.992661+00:00",
+  "total_indexed": 42224,
   "sources": {
     "Hacker News": {
       "total": 20,
-      "new": 20,
-      "elapsed": 0.44,
-      "last_fetch": "2026-12-04T21:06:38.366625+00:00"
+      "new": 13,
+      "elapsed": 0.12,
+      "last_fetch": "2026-12-05T08:16:31.661098+00:00"
     },
     "Lobsters": {
       "total": 25,
       "new": 8,
-      "elapsed": 0.54,
-      "last_fetch": "2026-12-04T21:06:38.902599+00:00"
+      "elapsed": 0.3,
+      "last_fetch": "2026-12-05T08:16:31.956796+00:00"
     },
     "Ars Technica": {
       "total": 20,
-      "new": 10,
-      "elapsed": 0.16,
-      "last_fetch": "2026-12-04T21:06:39.058824+00:00"
+      "new": 3,
+      "elapsed": 0.18,
+      "last_fetch": "2026-12-05T08:16:32.135375+00:00"
     },
     "The Verge": {
       "total": 10,
-      "new": 9,
-      "elapsed": 0.13,
-      "last_fetch": "2026-12-04T21:06:39.185245+00:00"
+      "new": 4,
+      "elapsed": 0.08,
+      "last_fetch": "2026-12-05T08:16:32.217947+00:00"
     },
     "BBC News": {
-      "total": 33,
-      "new": 27,
-      "elapsed": 0.28,
-      "last_fetch": "2026-12-04T21:06:39.461443+00:00"
+      "total": 26,
+      "new": 20,
+      "elapsed": 0.18,
+      "last_fetch": "2026-12-05T08:16:32.398399+00:00"
     },
     "NPR": {
       "total": 10,
-      "new": 10,
-      "elapsed": 0.28,
-      "last_fetch": "2026-12-04T21:06:39.740696+00:00"
+      "new": 2,
+      "elapsed": 0.17,
+      "last_fetch": "2026-12-05T08:16:32.570075+00:00"
     },
     "TechCrunch": {
       "total": 20,
-      "new": 7,
-      "elapsed": 0.06,
-      "last_fetch": "2026-12-04T21:06:39.801724+00:00"
+      "new": 4,
+      "elapsed": 0.07,
+      "last_fetch": "2026-12-05T08:16:32.640733+00:00"
     },
     "Wired": {
       "total": 50,
-      "new": 7,
-      "elapsed": 0.11,
-      "last_fetch": "2026-12-04T21:06:39.916672+00:00"
+      "new": 0,
+      "elapsed": 0.35,
+      "last_fetch": "2026-12-05T08:16:32.986221+00:00"
     },
     "36Kr": {
       "total": 0,
       "new": 0,
-      "elapsed": 0.93,
-      "last_fetch": "2026-12-04T21:06:40.848806+00:00"
+      "elapsed": 1.15,
+      "last_fetch": "2026-12-05T08:16:34.133729+00:00"
     },
     "少数派": {
       "total": 10,
-      "new": 1,
-      "elapsed": 0.98,
-      "last_fetch": "2026-12-04T21:06:41.832362+00:00"
+      "new": 0,
+      "elapsed": 1.6,
+      "last_fetch": "2026-12-05T08:16:35.731032+00:00"
     },
     "Science Daily": {
       "total": 60,
-      "new": 0,
-      "elapsed": 0.24,
-      "last_fetch": "2026-12-04T21:06:42.068769+00:00"
+      "new": 6,
+      "elapsed": 0.22,
+      "last_fetch": "2026-12-05T08:16:35.950861+00:00"
     },
     "Nature": {
       "total": 75,
-      "new": 7,
-      "elapsed": 0.18,
-      "last_fetch": "2026-12-04T21:06:42.247019+00:00"
+      "new": 1,
+      "elapsed": 0.27,
+      "last_fetch": "2026-12-05T08:16:36.225537+00:00"
     }
   }
 }

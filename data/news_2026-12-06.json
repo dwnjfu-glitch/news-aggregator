@@ -1,10 +1,442 @@
 [
   {
+    "title": "Body of missing child found in pond, say police",
+    "link": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+    "summary": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
+    "pubDate": "Sun, 06 Dec 2026 20:36:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "pubDate": "Sun, 06 Dec 2026 20:29:22 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 18 # Comments: 0",
+    "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Learnings from running an LLM honeypot network",
+    "link": "https://vectoral.com/blog/llm-honeypot-network",
+    "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 6 # Comments: 0",
+    "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+    "pubDate": "Sun, 06 Dec 2026 20:00:11 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+    "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+    "pubDate": "Sun, 06 Dec 2026 19:27:42 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
+    "pubDate": "Sun, 06 Dec 2026 19:26:15 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+    "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
+    "pubDate": "Sun, 06 Dec 2026 18:56:29 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Gambian president wins third term in tight election",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+    "pubDate": "Sun, 06 Dec 2026 18:53:33 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+    "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+    "pubDate": "Sun, 06 Dec 2026 18:46:09 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+    "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+    "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 19 # Comments: 23",
+    "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+    "pubDate": "Sun, 06 Dec 2026 18:02:44 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "How fast can you break an elliptic curve?",
+    "link": "https://ecdlp.live/",
+    "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 132 # Comments: 32",
+    "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+    "pubDate": "Sun, 06 Dec 2026 17:29:12 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+    "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+    "pubDate": "Sun, 06 Dec 2026 17:18:09 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+    "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+    "pubDate": "Sun, 06 Dec 2026 17:18:08 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 63 # Comments: 19",
+    "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "pubDate": "Sun, 06 Dec 2026 17:05:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+    "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+    "pubDate": "Sun, 06 Dec 2026 16:45:42 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "pubDate": "Sun, 06 Dec 2026 16:45:33 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+    "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 55 # Comments: 38",
+    "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "link": "https://cactuscompute.com/blog/mirage",
+    "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 40 # Comments: 10",
+    "pubDate": "Sun, 06 Dec 2026 16:35:19 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "pubDate": "Sun, 06 Dec 2026 16:32:36 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+    "summary": "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 85 # Comments: 32",
+    "pubDate": "Sun, 06 Dec 2026 16:32:32 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 269 # Comments: 46",
+    "pubDate": "Sun, 06 Dec 2026 16:20:37 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 609 # Comments: 230",
+    "pubDate": "Sun, 06 Dec 2026 16:04:41 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "pubDate": "Sun, 06 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+    "link": "https://sspai.com/post/119330",
+    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+    "pubDate": "Sun, 06 Dec 2026 15:16:26 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 301 # Comments: 159",
+    "pubDate": "Sun, 06 Dec 2026 14:46:23 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Business secretary warns against laws to slow AI development",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "pubDate": "Sun, 06 Dec 2026 14:43:37 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Expert commentaries on AI-generated mathematical proofs",
+    "link": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 14:37:24 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 173 # Comments: 100",
+    "pubDate": "Sun, 06 Dec 2026 14:28:54 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+    "pubDate": "Sun, 06 Dec 2026 14:08:35 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Police probe part of Lucy Letby investigation",
+    "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+    "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+    "pubDate": "Sun, 06 Dec 2026 14:06:13 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Two men arrested after girl dies crossing Channel",
+    "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+    "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+    "pubDate": "Sun, 06 Dec 2026 13:48:30 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 469 # Comments: 213",
+    "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "One year on from Bondi Beach shooting, Australia remembers",
+    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+    "pubDate": "Sun, 06 Dec 2026 13:04:25 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+    "pubDate": "Sun, 06 Dec 2026 12:58:27 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "An Antikythera Field Trip",
+    "link": "https://analogue.press/p/an-antikythera-field-trip",
+    "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 59 # Comments: 9",
+    "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "What are the filter / map / reduce of error handling?",
+    "link": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 12:51:47 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Local models are good enough now",
+    "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 429 # Comments: 363",
+    "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+    "pubDate": "Sun, 06 Dec 2026 12:13:38 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+    "link": "https://www.wired.com/review/akai-mpc-sample/",
+    "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+    "pubDate": "Sun, 06 Dec 2026 11:05:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+    "link": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+    "summary": "Intel erratum documentation: https://edc.intel.com/output/DownloadPdfDocument?id=11862 Comments",
+    "pubDate": "Sun, 06 Dec 2026 10:56:33 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+    "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+    "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+    "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+    "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+    "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+    "pubDate": "Sun, 06 Dec 2026 09:55:35 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "For random numbers on the GPU, encrypt a counter",
+    "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 09:03:52 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+    "link": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 08:27:51 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x9ely540o?at_medium=RSS&at_campaign=rss",
+    "summary": "It was claimed GCRE would create 1,000 jobs - but the rail project failed to secure required funds.",
+    "pubDate": "Sun, 06 Dec 2026 07:58:59 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
     "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
     "pubDate": "Sun, 06 Dec 2026 07:57:37 GMT",
     "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 276 # Comments: 128",
+    "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "California could be the first state to require standards for powerful AI models",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+    "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+    "pubDate": "Sun, 06 Dec 2026 07:38:44 -0500",
+    "source": "NPR",
     "category": "general"
   },
   {
@@ -16,6 +448,14 @@
     "category": "general"
   },
   {
+    "title": "One in five cancers may share the same hidden weakness",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+    "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein revers...",
+    "pubDate": "Sun, 06 Dec 2026 07:31:54 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
     "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
@@ -24,11 +464,27 @@
     "category": "general"
   },
   {
+    "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+    "summary": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
+    "pubDate": "Sun, 06 Dec 2026 07:25:35 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
     "title": "Niemann wins Australian Open as McIlroy struggles",
     "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
     "summary": "Joaquin Niemann wins a play-off to claim his second Australian Open title as Rory McIlroy's unlikely challenge fades with a 73.",
     "pubDate": "Sun, 06 Dec 2026 07:17:20 GMT",
     "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+    "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+    "pubDate": "Sun, 06 Dec 2026 07:00:00 -0500",
+    "source": "NPR",
     "category": "general"
   },
   {
@@ -56,6 +512,14 @@
     "category": "general"
   },
   {
+    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+    "link": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 05:46:49 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
     "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 70 # Comments: 14",
@@ -72,6 +536,38 @@
     "category": "tech"
   },
   {
+    "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+    "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+    "pubDate": "Sun, 06 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+    "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
+    "pubDate": "Sun, 06 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How we sped up Forester by 10x",
+    "link": "https://www.forester-notes.org/K9UX/",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "pubDate": "Sun, 06 Dec 2026 04:20:25 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
     "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
     "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 173 # Comments: 42",
@@ -86,6 +582,14 @@
     "pubDate": "Sun, 06 Dec 2026 03:58:28 +0000",
     "source": "Hacker News",
     "category": "tech"
+  },
+  {
+    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "pubDate": "Sun, 06 Dec 2026 03:53:14 -0500",
+    "source": "NPR",
+    "category": "general"
   },
   {
     "title": "Surfer dies in shark attack in eastern Australia",
@@ -112,6 +616,22 @@
     "category": "general"
   },
   {
+    "title": "The same physics that holds matter together could be driving the universe apart",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+    "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the ...",
+    "pubDate": "Sun, 06 Dec 2026 02:34:35 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
+    "link": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
+    "summary": "Comments",
+    "pubDate": "Sun, 06 Dec 2026 02:32:31 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
     "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 58 # Comments: 5",
@@ -134,6 +654,14 @@
     "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
     "source": "Hacker News",
     "category": "tech"
+  },
+  {
+    "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+    "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pa...",
+    "pubDate": "Sun, 06 Dec 2026 01:39:56 EST",
+    "source": "Science Daily",
+    "category": "science"
   },
   {
     "title": "The battle to boost children's speaking skills in the age of screens",
@@ -240,12 +768,28 @@
     "category": "tech"
   },
   {
+    "title": "Slopaganda, human and mogging - what we can read into the words of the year",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
+    "summary": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary.",
+    "pubDate": "Sun, 06 Dec 2026 00:01:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "The lowest-quality title race in years? Man City and Co stumble again",
     "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
     "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
     "pubDate": "Sat, 05 Dec 2026 23:50:16 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+    "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
+    "pubDate": "Sat, 05 Dec 2026 23:19:35 EST",
+    "source": "Science Daily",
+    "category": "science"
   },
   {
     "title": "I gave Claude a $100 drone and some instructions",
@@ -328,12 +872,44 @@
     "category": "general"
   },
   {
+    "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+    "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes...",
+    "pubDate": "Sat, 05 Dec 2026 18:50:41 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Scientists discover a hidden world of microbial activity on your skin",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+    "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more tar...",
+    "pubDate": "Sat, 05 Dec 2026 18:42:20 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Popular dairy alternatives could leave you short on four essential nutrients",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+    "summary": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake ...",
+    "pubDate": "Sat, 05 Dec 2026 17:58:13 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Young Nigerians going off campus and getting online as social media industry booms",
     "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
     "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
     "pubDate": "Sat, 05 Dec 2026 17:48:43 -0500",
     "source": "NPR",
     "category": "general"
+  },
+  {
+    "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+    "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+    "pubDate": "Sat, 05 Dec 2026 17:38:35 EST",
+    "source": "Science Daily",
+    "category": "science"
   },
   {
     "title": "What you need to know about new White House press secretary Mike Waltz",
@@ -344,11 +920,67 @@
     "category": "general"
   },
   {
+    "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold drama...",
+    "pubDate": "Sat, 05 Dec 2026 16:29:51 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "NixOS deployment tool Colmena 0.6.0 released",
     "link": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
     "summary": "Comments",
     "pubDate": "Sat, 05 Dec 2026 15:54:51 -0600",
     "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "People who live to 100 share a surprising gut bacteria trait",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+    "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+    "pubDate": "Sat, 05 Dec 2026 15:51:29 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the compan...",
+    "pubDate": "2026-12-06T14:11:59-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "The uncredited father of the CD has died",
+    "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+    "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical...",
+    "pubDate": "2026-12-06T13:25:27-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators...",
+    "pubDate": "2026-12-06T11:21:15-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+    "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on ...",
+    "pubDate": "2026-12-06T09:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "There are too many yearly app recaps",
+    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps w...",
+    "pubDate": "2026-12-06T08:00:00-05:00",
+    "source": "The Verge",
     "category": "tech"
   },
   {

@@ -24,6 +24,14 @@
     "category": "tech"
   },
   {
+    "title": "A clever physics trick could capture the sunlight that solar panels miss",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+    "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot co...",
+    "pubDate": "Wed, 16 Dec 2026 23:21:43 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "link": "https://wisdomtable.ai/",
     "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The i...",
@@ -72,6 +80,14 @@
     "category": "tech"
   },
   {
+    "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+    "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a ...",
+    "pubDate": "Wed, 16 Dec 2026 21:57:16 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
     "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
     "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
@@ -96,6 +112,14 @@
     "category": "general"
   },
   {
+    "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+    "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s ea...",
+    "pubDate": "Wed, 16 Dec 2026 21:04:31 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Upcoming Critical PHP Security Release",
     "link": "https://www.php.net/archive/2026.php",
     "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 197 # Comments: 119",
@@ -118,6 +142,14 @@
     "pubDate": "Wed, 16 Dec 2026 17:52:15 -0500",
     "source": "NPR",
     "category": "general"
+  },
+  {
+    "title": "Upcoming Critical PHP Security Release",
+    "link": "https://www.php.net/archive/2026.php#2026-12-16-1",
+    "summary": "Comments",
+    "pubDate": "Wed, 16 Dec 2026 17:51:47 -0600",
+    "source": "Lobsters",
+    "category": "tech"
   },
   {
     "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
@@ -152,6 +184,14 @@
     "category": "general"
   },
   {
+    "title": "What's using all my System Data on iOS?",
+    "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 257 # Comments: 78",
+    "pubDate": "Wed, 16 Dec 2026 16:00:10 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
     "title": "X.Org Server 26.1 Released (First Major In Five Years)",
     "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
     "summary": "Comments",
@@ -168,12 +208,180 @@
     "category": "tech"
   },
   {
+    "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+    "link": "https://sspai.com/post/99910",
+    "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。 查看全文",
+    "pubDate": "Thu, 17 Dec 2026 17:18:05 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+    "link": "https://sspai.com/post/120090",
+    "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
+    "pubDate": "Thu, 17 Dec 2026 14:16:18 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "Jail and health board fined £460,000 over Covid death prisoner",
+    "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss",
+    "summary": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
+    "pubDate": "Thu, 17 Dec 2026 13:23:20 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+    "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+    "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+    "pubDate": "Thu, 17 Dec 2026 13:23:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+    "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+    "pubDate": "Thu, 17 Dec 2026 13:22:47 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Talksport apologises for Nicholas' suicide remark",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+    "pubDate": "Thu, 17 Dec 2026 13:17:53 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "BBC presses PM following plan announcement",
+    "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
+    "summary": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
+    "pubDate": "Thu, 17 Dec 2026 13:16:22 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "England's esports team crowned champions of Europe",
+    "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+    "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+    "pubDate": "Thu, 17 Dec 2026 13:05:17 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Science Corp. is making a \"living\" brain implant",
+    "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+    "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+    "pubDate": "Thu, 17 Dec 2026 13:00:01 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Man sentenced for punching celebrant at son's funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c63dgg42vll2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gye Worthy was given a 24-month community order at Teesside Magistrates' Court.",
+    "pubDate": "Thu, 17 Dec 2026 12:59:44 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+    "pubDate": "Thu, 17 Dec 2026 12:55:51 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "What's in the prime minister's 10-year plan?",
+    "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+    "pubDate": "Thu, 17 Dec 2026 12:38:34 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
+    "summary": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
+    "pubDate": "Thu, 17 Dec 2026 12:34:02 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "pubDate": "Thu, 17 Dec 2026 12:29:05 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "趁着年底，我们把几款复古周边做成了盲盒",
     "link": "https://sspai.com/post/120850",
     "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
     "pubDate": "Thu, 17 Dec 2026 12:24:13 +0800",
     "source": "少数派",
     "category": "tech-cn"
+  },
+  {
+    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+    "pubDate": "Thu, 17 Dec 2026 12:17:37 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "ESA member states approve 1% of funding required for human spaceflight program",
+    "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+    "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+    "pubDate": "Thu, 17 Dec 2026 12:15:24 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    "pubDate": "Thu, 17 Dec 2026 12:08:21 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "summary": "Experts explain why open models don’t work quite like open source software.",
+    "pubDate": "Thu, 17 Dec 2026 12:00:05 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+    "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+    "summary": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
+    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+    "pubDate": "Thu, 17 Dec 2026 11:45:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Why it matters that 2026 will become UK's warmest year on record",
+    "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+    "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+    "pubDate": "Thu, 17 Dec 2026 11:41:37 GMT",
+    "source": "BBC News",
+    "category": "general"
   },
   {
     "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
@@ -184,12 +392,196 @@
     "category": "tech-cn"
   },
   {
+    "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+    "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+    "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+    "pubDate": "Thu, 17 Dec 2026 11:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "summary": "Article URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html Comments URL: https://news.ycombinator.com/item?id=50934184 Points: 42 # Comments: 21",
+    "pubDate": "Thu, 17 Dec 2026 11:25:20 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "pubDate": "Thu, 17 Dec 2026 11:20:14 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+    "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+    "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+    "pubDate": "Thu, 17 Dec 2026 11:15:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Belgian FA considers legal action against Fifa over Balogun",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+    "pubDate": "Thu, 17 Dec 2026 11:05:43 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
+    "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+    "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+    "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "McIlroy goes close to hole-in-one with putter",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+    "pubDate": "Thu, 17 Dec 2026 10:44:15 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "pubDate": "Thu, 17 Dec 2026 10:07:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
     "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
     "link": "https://sspai.com/post/120876",
     "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
     "pubDate": "Thu, 17 Dec 2026 08:40:09 +0800",
     "source": "少数派",
     "category": "tech-cn"
+  },
+  {
+    "title": "Man charged over 'targeted' hit-and-run death of social media influencer",
+    "link": "https://www.bbc.co.uk/news/articles/ckqx554110xyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Peter Yuill was a self-styled survivalist who posted videos on social media under the name Scottish Survival Expert.",
+    "pubDate": "Thu, 17 Dec 2026 08:34:06 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "The case of the bug that caused network cards to catch fire",
+    "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+    "summary": "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 24 # Comments: 3",
+    "pubDate": "Thu, 17 Dec 2026 08:25:49 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Fluctuating blood pressure may be more dangerous than previously thought",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+    "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar...",
+    "pubDate": "Thu, 17 Dec 2026 08:07:29 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "The Spurs player who returned four months after brain surgery",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+    "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+    "pubDate": "Thu, 17 Dec 2026 07:59:07 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+    "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+    "pubDate": "Thu, 17 Dec 2026 07:58:10 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Your pet may not be the stress reliever you think it is",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+    "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
+    "pubDate": "Thu, 17 Dec 2026 07:49:19 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+    "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combinat...",
+    "pubDate": "Thu, 17 Dec 2026 07:15:25 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "pubDate": "Thu, 17 Dec 2026 07:13:24 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How to stop trying to fix yourself and unlock contentment",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+    "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+    "pubDate": "Thu, 17 Dec 2026 07:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+    "pubDate": "Thu, 17 Dec 2026 06:43:09 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Introducing HTC, The Haskell Typechecker",
+    "link": "https://artingh.com/posts/introducing-htc/index.html",
+    "summary": "Comments",
+    "pubDate": "Thu, 17 Dec 2026 06:36:56 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+    "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to stor...",
+    "pubDate": "Thu, 17 Dec 2026 06:24:06 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "I've always been called slow & now I know why - Joyce",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
+    "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+    "pubDate": "Thu, 17 Dec 2026 06:20:18 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Writing a debugger for ArkScript",
+    "link": "https://lexp.lt/posts/writing_a_debugger_for_arkscript/",
+    "summary": "Comments",
+    "pubDate": "Thu, 17 Dec 2026 06:12:57 -0600",
+    "source": "Lobsters",
+    "category": "tech"
   },
   {
     "title": "Trump vetoes Epstein files bill minutes before deadline",
@@ -208,11 +600,59 @@
     "category": "general"
   },
   {
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "pubDate": "Thu, 17 Dec 2026 05:22:33 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
     "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
     "pubDate": "Thu, 17 Dec 2026 05:13:55 GMT",
     "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "'Walking soccer' keeps athletes on the field into old age",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+    "pubDate": "Thu, 17 Dec 2026 05:06:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+    "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+    "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+    "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+    "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+    "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+    "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+    "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
     "category": "general"
   },
   {
@@ -232,12 +672,36 @@
     "category": "tech"
   },
   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+    "summary": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
+    "pubDate": "Thu, 17 Dec 2026 04:19:04 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
     "title": "Met Police to patrol near mosques and Islamic schools after email threat",
     "link": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss",
     "summary": "The Met said the email \"clearly intended to cause harm and fear\" but there was no evidence of an imminent actual threat.",
     "pubDate": "Thu, 17 Dec 2026 04:15:58 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "How and when to guix pull like a pro",
+    "link": "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html",
+    "summary": "Comments",
+    "pubDate": "Thu, 17 Dec 2026 04:05:45 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+    "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+    "pubDate": "Thu, 17 Dec 2026 03:16:48 EST",
+    "source": "Science Daily",
+    "category": "science"
   },
   {
     "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
@@ -272,12 +736,28 @@
     "category": "general"
   },
   {
+    "title": "Two catchy songs, one familiar tune and a $10m dispute",
+    "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+    "pubDate": "Thu, 17 Dec 2026 01:51:07 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "A woman buried in France 23k years ago carried Siberian DNA",
     "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
     "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 49 # Comments: 8",
     "pubDate": "Thu, 17 Dec 2026 01:49:38 +0000",
     "source": "Hacker News",
     "category": "tech"
+  },
+  {
+    "title": "Young Africans hired to play video games for Chinese players",
+    "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+    "pubDate": "Thu, 17 Dec 2026 01:28:36 GMT",
+    "source": "BBC News",
+    "category": "general"
   },
   {
     "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
@@ -352,6 +832,14 @@
     "category": "general"
   },
   {
+    "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+    "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanc...",
+    "pubDate": "Thu, 17 Dec 2026 00:50:58 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
     "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
@@ -416,6 +904,94 @@
     "category": "tech"
   },
   {
+    "title": "RIP, Kovacs",
+    "link": "https://aphyr.com/posts/432-rip-kovacs",
+    "summary": "Comments",
+    "pubDate": "Thu, 17 Dec 2026 00:02:31 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Celebrating Chris Rea and his greatest hits",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC",
+    "summary": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
+    "pubDate": "Sat, 12 Dec 2026 21:24:59 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Flood Ready: Are We Prepared?",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News",
+    "summary": "England's flood future: the communities adapting to increasingly extreme weather.",
+    "pubDate": "Mon, 14 Dec 2026 23:10:33 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, instituti...",
+    "pubDate": "2026-12-17T08:30:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+    "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+    "summary": "TikTok has been fined &#8364;1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, an...",
+    "pubDate": "2026-12-17T08:07:21-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+    "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+    "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized [&...",
+    "pubDate": "2026-12-17T08:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Tesla spent 2026 quietly quitting the car business",
+    "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+    "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engine...",
+    "pubDate": "2026-12-17T07:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Google is limiting Search results for users who aren’t signed in",
+    "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+    "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictio...",
+    "pubDate": "2026-12-17T06:26:21-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "What does Jason Arday’s death mean for sociology?",
+    "link": "https://www.nature.com/articles/d41586-026-03873-8",
+    "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
+    "pubDate": "2026-12-17",
+    "source": "Nature",
+    "category": "science"
+  },
+  {
+    "title": "Science in 2027: the discoveries to watch for in the coming year",
+    "link": "https://www.nature.com/articles/d41586-026-03975-3",
+    "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03975-3 AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.",
+    "pubDate": "2026-12-17",
+    "source": "Nature",
+    "category": "science"
+  },
+  {
+    "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+    "link": "https://www.nature.com/articles/d41586-026-03860-z",
+    "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.",
+    "pubDate": "2026-12-17",
+    "source": "Nature",
+    "category": "science"
+  },
+  {
     "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
     "link": "https://www.nature.com/articles/d41586-026-04072-1",
     "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
@@ -428,6 +1004,14 @@
     "link": "https://www.nature.com/articles/d41586-026-04134-4",
     "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
     "pubDate": "2026-12-17",
+    "source": "Nature",
+    "category": "science"
+  },
+  {
+    "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+    "link": "https://www.nature.com/articles/s41586-026-11437-z",
+    "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11437-z The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa.",
+    "pubDate": "2026-12-16",
     "source": "Nature",
     "category": "science"
   },

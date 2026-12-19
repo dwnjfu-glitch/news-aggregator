@@ -1,9 +1,201 @@
 [
   {
+    "title": "Meet the 103-year-old man mistaken for a toddler",
+    "link": "https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Somerset centenarian said the issue has caused a lot of frustration and annoyance",
+    "pubDate": "Tue, 15 Dec 2026 16:21:00 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "Missing cat found at hotel 40 miles from home",
     "link": "https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&at_campaign=rss",
     "summary": "Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.",
     "pubDate": "Thu, 17 Dec 2026 13:32:23 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Friends win Christmas card competition with design inspired by their heart conditions",
+    "link": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss",
+    "summary": "Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.",
+    "pubDate": "Thu, 17 Dec 2026 05:58:51 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "summary": "NYC passed a separate ban on December 12.",
+    "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "link": "https://sspai.com/post/121048",
+    "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+    "pubDate": "Sat, 19 Dec 2026 21:00:00 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+    "pubDate": "Sat, 19 Dec 2026 20:35:02 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+    "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+    "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 77 # Comments: 18",
+    "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Donnarumma slips up again to leave questions over Man City keeper",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+    "pubDate": "Sat, 19 Dec 2026 18:46:10 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+    "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+    "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 113 # Comments: 41",
+    "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Brook defended after ugly dismissal in first Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+    "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+    "pubDate": "Sat, 19 Dec 2026 18:09:04 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Brilliant computer chip Diné weaving",
+    "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 97 # Comments: 15",
+    "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 43 # Comments: 3",
+    "pubDate": "Sat, 19 Dec 2026 17:41:33 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+    "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+    "pubDate": "Sat, 19 Dec 2026 17:16:57 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Precision Clock XL",
+    "link": "https://mitxela.com/projects/precision_clock_xl",
+    "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 10 # Comments: 0",
+    "pubDate": "Sat, 19 Dec 2026 17:15:26 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Greaves last woman standing as Chisnall beats Ashton",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+    "pubDate": "Sat, 19 Dec 2026 16:55:25 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Low Tech Webring Directory",
+    "link": "https://emreed.net/LowTech_Directory",
+    "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 76 # Comments: 24",
+    "pubDate": "Sat, 19 Dec 2026 16:16:56 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "link": "https://github.com/the-shop/mitnc",
+    "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1389 # Comments: 365",
+    "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+    "pubDate": "Sat, 19 Dec 2026 16:00:36 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "pubDate": "Sat, 19 Dec 2026 15:59:59 GMT",
     "source": "BBC News",
     "category": "general"
   },
@@ -16,12 +208,84 @@
     "category": "tech-cn"
   },
   {
+    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 244 # Comments: 73",
+    "pubDate": "Sat, 19 Dec 2026 15:58:33 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
     "title": "中国古代寺庙认神指南",
     "link": "https://sspai.com/post/119975",
     "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
     "pubDate": "Sat, 19 Dec 2026 15:45:30 +0800",
     "source": "少数派",
     "category": "tech-cn"
+  },
+  {
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 177 # Comments: 164",
+    "pubDate": "Sat, 19 Dec 2026 15:15:45 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Nitrokey is now  FIDO Level 2 certified",
+    "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+    "summary": "Very nice to have this in open hardware. That means you can really build and inspect this from scratch. Comments",
+    "pubDate": "Sat, 19 Dec 2026 15:14:39 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "link": "https://twitter.com/mark_k/status/2134189805395120497",
+    "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1596 # Comments: 616",
+    "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "West End star 'unnerved' after hotel staff entered room",
+    "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
+    "pubDate": "Sat, 19 Dec 2026 13:45:40 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+    "pubDate": "Sat, 19 Dec 2026 13:17:05 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "pubDate": "Sat, 19 Dec 2026 13:01:23 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+    "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Pwning the Wii: Contentbomb",
+    "link": "https://layle.me/posts/contentbomb/",
+    "summary": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 26 # Comments: 2",
+    "pubDate": "Sat, 19 Dec 2026 12:47:13 +0000",
+    "source": "Hacker News",
+    "category": "tech"
   },
   {
     "title": "Dune apologises for costume designer's comments after China premiere cancelled",
@@ -61,6 +325,22 @@
     "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
     "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
     "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Linear scan register allocation in Datalog",
+    "link": "https://bernsteinbear.com/blog/lsra-datalog/",
+    "summary": "Comments",
+    "pubDate": "Sat, 19 Dec 2026 11:59:56 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Are we over Electron yet?",
+    "link": "https://areweoverelectronyet.com",
+    "summary": "Comments",
+    "pubDate": "Sat, 19 Dec 2026 11:56:52 -0600",
+    "source": "Lobsters",
     "category": "tech"
   },
   {
@@ -128,6 +408,14 @@
     "category": "tech"
   },
   {
+    "title": "Semantic Versioning is Dead",
+    "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "summary": "Comments",
+    "pubDate": "Sat, 19 Dec 2026 09:55:05 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
     "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
     "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
     "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
@@ -142,6 +430,14 @@
     "pubDate": "Sat, 19 Dec 2026 08:24:04 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "Progress on Fearless SIMD since v1.0",
+    "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+    "summary": "Comments",
+    "pubDate": "Sat, 19 Dec 2026 07:32:48 -0600",
+    "source": "Lobsters",
+    "category": "tech"
   },
   {
     "title": "US says thousands of Somali refugees could be deported",
@@ -254,6 +550,14 @@
     "pubDate": "Sat, 19 Dec 2026 04:28:08 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 36 # Comments: 2",
+    "pubDate": "Sat, 19 Dec 2026 03:48:35 +0000",
+    "source": "Hacker News",
+    "category": "tech"
   },
   {
     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
@@ -536,6 +840,14 @@
     "category": "tech"
   },
   {
+    "title": "Digital Watercolors Postcards",
+    "link": "https://postcards.olup.me/windward-point",
+    "summary": "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 13 # Comments: 0",
+    "pubDate": "Fri, 18 Dec 2026 22:19:41 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
     "title": "Immich v4.0",
     "link": "https://immich.app/blog/v4.0.0-release",
     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 228 # Comments: 90",
@@ -630,6 +942,54 @@
     "pubDate": "Fri, 18 Dec 2026 12:55:39 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "The Verge’s 2026 holiday gift guide for kids",
+    "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+    "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+    "pubDate": "2026-12-19T10:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+    "pubDate": "2026-12-19T10:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Of course AI can’t make GTA VI",
+    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that mak...",
+    "pubDate": "2026-12-19T09:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+    "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+    "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and i...",
+    "pubDate": "2026-12-19T09:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Our favorite Installer things of 2026",
+    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional sto...",
+    "pubDate": "2026-12-19T08:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+    "link": "https://www.nature.com/articles/d41586-026-04164-y",
+    "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "pubDate": "2026-12-19",
+    "source": "Nature",
+    "category": "science"
   },
   {
     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",

@@ -32,6 +32,14 @@
     "category": "tech"
   },
   {
+    "title": "A common dietary fat may be fueling chronic itching",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+    "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itchin...",
+    "pubDate": "Thu, 24 Dec 2026 22:27:26 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
     "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
     "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
@@ -64,12 +72,372 @@
     "category": "general"
   },
   {
+    "title": "Strictly Come Dancing crowns its Christmas champions",
+    "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+    "pubDate": "Fri, 25 Dec 2026 18:38:38 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Challenging projects every programmer should try (2019)",
+    "link": "https://austinhenley.com/blog/challengingprojects.html",
+    "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 9 # Comments: 1",
+    "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "本周看什么 | 最近值得一看的 10 部作品",
+    "link": "https://sspai.com/post/121577",
+    "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
+    "pubDate": "Fri, 25 Dec 2026 18:03:41 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+    "link": "https://freenet.org/about/news/freenet-1-0/",
+    "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 30 # Comments: 4",
+    "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+    "link": "https://www.tomdco.com/projects/chronos",
+    "summary": "Article URL: https://www.tomdco.com/projects/chronos Comments URL: https://news.ycombinator.com/item?id=51052040 Points: 11 # Comments: 2",
+    "pubDate": "Fri, 25 Dec 2026 18:00:57 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "What Makes a Quantum Programming Language?",
+    "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 8 # Comments: 0",
+    "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Is Your API Latin or Mandarin?",
+    "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+    "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 8 # Comments: 0",
+    "pubDate": "Fri, 25 Dec 2026 17:56:10 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+    "link": "https://github.com/italianconcerto/roguelm",
+    "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 4 # Comments: 0",
+    "pubDate": "Fri, 25 Dec 2026 17:48:18 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "pubDate": "Fri, 25 Dec 2026 17:42:42 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 5 # Comments: 0",
+    "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+    "pubDate": "Fri, 25 Dec 2026 17:30:13 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "link": "https://github.com/ErikHellman/kiri/",
+    "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open...",
+    "pubDate": "Fri, 25 Dec 2026 17:15:56 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "link": "https://microsprite.com/",
+    "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 18 # Comments: 3",
+    "pubDate": "Fri, 25 Dec 2026 17:03:56 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+    "pubDate": "Fri, 25 Dec 2026 17:00:53 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "link": "https://rejigged.app/",
+    "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a ki...",
+    "pubDate": "Fri, 25 Dec 2026 16:49:28 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+    "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+    "summary": "Article URL: https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/ Comments URL: https://news.ycombinator.com/item?id=51050900 Points: 14 # Comments: 9",
+    "pubDate": "Fri, 25 Dec 2026 16:13:28 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Inference Cooperative is AI under users' control",
+    "link": "https://docs.inference.coop/",
+    "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 138 # Comments: 44",
+    "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+    "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+    "pubDate": "Fri, 25 Dec 2026 15:33:54 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+    "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+    "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+    "pubDate": "Fri, 25 Dec 2026 15:19:36 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Watch: The King's Christmas message in full",
+    "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+    "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+    "pubDate": "Fri, 25 Dec 2026 15:10:04 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+    "link": "https://sspai.com/post/121353",
+    "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
+    "pubDate": "Fri, 25 Dec 2026 15:00:00 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "Found a backdoor on my NixOS laptop",
+    "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 361 # Comments: 230",
+    "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Coinbase Hack – $80M+ Stolen",
+    "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 195 # Comments: 42",
+    "pubDate": "Fri, 25 Dec 2026 14:24:43 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 57 # Comments: 13",
+    "pubDate": "Fri, 25 Dec 2026 14:05:26 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "link": "https://github.com/cl3m/swift-native",
+    "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comment...",
+    "pubDate": "Fri, 25 Dec 2026 14:02:29 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "pubDate": "Fri, 25 Dec 2026 14:01:20 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+    "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+    "summary": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 50 # Comments: 5",
+    "pubDate": "Fri, 25 Dec 2026 14:00:12 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+    "pubDate": "Fri, 25 Dec 2026 13:50:32 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "pubDate": "Fri, 25 Dec 2026 12:33:44 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Murder arrest after man found stabbed in Birmingham house",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22l418qnno?at_medium=RSS&at_campaign=rss",
+    "summary": "The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.",
+    "pubDate": "Fri, 25 Dec 2026 12:23:23 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "When England's players held a Christmas panto",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+    "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+    "pubDate": "Fri, 25 Dec 2026 12:04:29 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "66 goals in 10 games - the most remarkable day in English football history?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+    "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+    "pubDate": "Fri, 25 Dec 2026 12:02:24 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+    "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+    "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+    "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Element Roku TV Smart Projector Review: Simply Budget",
+    "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+    "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+    "pubDate": "Fri, 25 Dec 2026 11:15:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "summary": "This holiday season, give the gift of repairability.",
+    "pubDate": "Fri, 25 Dec 2026 11:00:28 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Folding Phones Finally Broke Through in 2026",
+    "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+    "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+    "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+    "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+    "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+    "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "UK records its mildest Christmas Day morning on record",
+    "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+    "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+    "pubDate": "Fri, 25 Dec 2026 10:48:04 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "What are you doing this weekend?",
+    "link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+    "pubDate": "Fri, 25 Dec 2026 10:41:37 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+    "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+    "pubDate": "Fri, 25 Dec 2026 10:33:18 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Everything to Look for When Buying a New Laptop Right Now",
+    "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+    "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+    "pubDate": "Fri, 25 Dec 2026 10:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
     "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
     "link": "https://sspai.com/post/119962",
     "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
     "pubDate": "Fri, 25 Dec 2026 10:24:53 +0800",
     "source": "少数派",
     "category": "tech-cn"
+  },
+  {
+    "title": "This Is What a Quantum Guitar Sounds Like",
+    "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+    "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+    "pubDate": "Fri, 25 Dec 2026 10:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Tribe out of tour after Christmas Eve eye surgery",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+    "pubDate": "Fri, 25 Dec 2026 09:43:10 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "summary": "Comments",
+    "pubDate": "Fri, 25 Dec 2026 09:10:08 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+    "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+    "summary": "Comments",
+    "pubDate": "Fri, 25 Dec 2026 09:02:41 -0600",
+    "source": "Lobsters",
+    "category": "tech"
   },
   {
     "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
@@ -80,11 +448,83 @@
     "category": "tech-cn"
   },
   {
+    "title": "The 26 best sports photos of 2026 - and the stories behind them",
+    "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+    "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+    "pubDate": "Fri, 25 Dec 2026 08:35:33 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
+    "pubDate": "Fri, 25 Dec 2026 08:31:12 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "What is it like to play sport on Christmas Day?",
+    "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
+    "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+    "pubDate": "Fri, 25 Dec 2026 08:13:50 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Ruby 4.1.0 Released",
+    "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "summary": "Comments",
+    "pubDate": "Fri, 25 Dec 2026 07:56:29 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+    "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care...",
+    "pubDate": "Fri, 25 Dec 2026 07:33:38 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "pubDate": "Fri, 25 Dec 2026 07:21:37 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How AI companies can avoid paying their fair share",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+    "pubDate": "Fri, 25 Dec 2026 07:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Distrobox 2.0.0 released (rewritten in Go)",
+    "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "summary": "Comments",
+    "pubDate": "Fri, 25 Dec 2026 06:41:56 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
     "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
     "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
     "summary": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
     "pubDate": "Fri, 25 Dec 2026 06:03:59 GMT",
     "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "pubDate": "Fri, 25 Dec 2026 05:56:42 -0500",
+    "source": "NPR",
     "category": "general"
   },
   {
@@ -102,6 +542,46 @@
     "pubDate": "Fri, 25 Dec 2026 05:34:38 +0000",
     "source": "Hacker News",
     "category": "tech"
+  },
+  {
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "pubDate": "Fri, 25 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+    "pubDate": "Fri, 25 Dec 2026 04:47:36 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
+    "pubDate": "Fri, 25 Dec 2026 04:47:07 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Woman recalls how she became an organ donor for a child",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+    "pubDate": "Fri, 25 Dec 2026 04:46:32 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Ozempic may become less effective every time you stop and restart it",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+    "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the dr...",
+    "pubDate": "Fri, 25 Dec 2026 03:56:25 EST",
+    "source": "Science Daily",
+    "category": "science"
   },
   {
     "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
@@ -133,6 +613,14 @@
     "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 69 # Comments: 34",
     "pubDate": "Fri, 25 Dec 2026 02:49:27 +0000",
     "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "summary": "Comments",
+    "pubDate": "Fri, 25 Dec 2026 02:41:55 -0600",
+    "source": "Lobsters",
     "category": "tech"
   },
   {
@@ -198,5 +686,29 @@
     "pubDate": "Fri, 25 Dec 2026 00:01:00 -0500",
     "source": "NPR",
     "category": "general"
+  },
+  {
+    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famousl...",
+    "pubDate": "2026-12-25T08:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8...",
+    "pubDate": "2026-12-25T07:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Volkswagen is the canary in China’s automotive coal mine",
+    "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breeze...",
+    "pubDate": "2026-12-25T07:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
   }
 ]

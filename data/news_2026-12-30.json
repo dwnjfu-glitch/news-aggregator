@@ -1,11 +1,595 @@
 [
   {
+    "title": "How to Install Anubis on SteamOS",
+    "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 15 # Comments: 5",
+    "pubDate": "Wed, 30 Dec 2026 23:00:52 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 87 # Comments: 12",
+    "pubDate": "Wed, 30 Dec 2026 22:47:32 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "link": "https://arxiv.org/abs/2612.40127",
+    "summary": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3",
+    "pubDate": "Wed, 30 Dec 2026 22:34:47 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "How does the UK honours system work?",
+    "link": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
+    "summary": "How the New Year, King's Birthday, and other UK honours are decided and awarded.",
+    "pubDate": "Wed, 30 Dec 2026 22:33:01 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Mums who pushed for online safety changes get New Year Honours",
+    "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+    "pubDate": "Wed, 30 Dec 2026 22:32:39 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Rabbi who barricaded doors in synagogue attack honoured",
+    "link": "https://www.bbc.co.uk/news/articles/c9vggp5y64yzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.",
+    "pubDate": "Wed, 30 Dec 2026 22:31:38 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+    "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+    "pubDate": "Wed, 30 Dec 2026 22:31:28 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+    "pubDate": "Wed, 30 Dec 2026 22:30:39 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+    "pubDate": "Wed, 30 Dec 2026 22:30:05 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 90 # Comments: 23",
+    "pubDate": "Wed, 30 Dec 2026 22:10:02 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 45 # Comments: 8",
+    "pubDate": "Wed, 30 Dec 2026 22:09:49 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+    "pubDate": "Wed, 30 Dec 2026 22:00:12 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14",
+    "pubDate": "Wed, 30 Dec 2026 21:55:29 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "AI is taking away my vacation",
+    "link": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+    "summary": "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0",
+    "pubDate": "Wed, 30 Dec 2026 21:55:23 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+    "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+    "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+    "pubDate": "Wed, 30 Dec 2026 21:07:58 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "pubDate": "Wed, 30 Dec 2026 21:03:27 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "pubDate": "Wed, 30 Dec 2026 20:19:05 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "The Trump Administration doesn't have a science policy; it has four",
+    "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+    "summary": "The administration's approach to science is even more confused than it needs to be.",
+    "pubDate": "Wed, 30 Dec 2026 20:12:33 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 254 # Comments: 89",
+    "pubDate": "Wed, 30 Dec 2026 20:12:23 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Terminal Graphics Kit",
+    "link": "https://www.tgk.dev/",
+    "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 70 # Comments: 37",
+    "pubDate": "Wed, 30 Dec 2026 19:51:05 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "link": "https://massr.net/maths/two-synthetic-rh/",
+    "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 72 # Comments: 49",
+    "pubDate": "Wed, 30 Dec 2026 19:38:51 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Past Imperfect: The art of telling the full story",
+    "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 33 # Comments: 5",
+    "pubDate": "Wed, 30 Dec 2026 19:22:42 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+    "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 47 # Comments: 24",
+    "pubDate": "Wed, 30 Dec 2026 19:16:35 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "My Dinner with Rasputin (1924)",
+    "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 45 # Comments: 15",
+    "pubDate": "Wed, 30 Dec 2026 19:16:23 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Is Kalshi stacked against the little guy?",
+    "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+    "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+    "pubDate": "Wed, 30 Dec 2026 18:49:46 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Fifteen taken to hospital after tower block fire",
+    "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.",
+    "pubDate": "Wed, 30 Dec 2026 18:40:02 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+    "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+    "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
+    "pubDate": "Wed, 30 Dec 2026 18:35:33 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+    "pubDate": "Wed, 30 Dec 2026 18:33:47 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+    "pubDate": "Wed, 30 Dec 2026 17:44:09 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Withings' reverses banning GrapheneOS after pressure",
+    "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 206 # Comments: 57",
+    "pubDate": "Wed, 30 Dec 2026 17:30:17 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Down the USB-C rabbit hole",
+    "link": "https://chuck.is/usb-c/",
+    "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 270 # Comments: 165",
+    "pubDate": "Wed, 30 Dec 2026 17:21:28 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+    "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+    "pubDate": "Wed, 30 Dec 2026 17:05:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+    "link": "https://sspai.com/post/121517",
+    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+    "pubDate": "Wed, 30 Dec 2026 17:00:14 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+    "pubDate": "Wed, 30 Dec 2026 16:55:03 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Drawing 2D SDFs as if they were vector shapes",
+    "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 16:52:05 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Ladybird is now available for Windows",
+    "link": "https://ladybird.org/posts/windows-alpha/",
+    "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 815 # Comments: 406",
+    "pubDate": "Wed, 30 Dec 2026 16:50:14 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Geothermal promises to start reshaping the grid in 2027",
+    "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+    "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+    "pubDate": "Wed, 30 Dec 2026 16:45:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "How LLMs work, an intuitive and visual guide",
+    "link": "https://www.jonathanlhuang.com/llms/",
+    "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 624 # Comments: 132",
+    "pubDate": "Wed, 30 Dec 2026 16:38:29 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 338 # Comments: 112",
+    "pubDate": "Wed, 30 Dec 2026 16:34:35 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+    "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+    "pubDate": "Wed, 30 Dec 2026 15:43:18 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The latest attacks have drawn condemnation from countries around the world.",
+    "pubDate": "Wed, 30 Dec 2026 15:35:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Man charged with murder of his mother in south-east London",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+    "pubDate": "Wed, 30 Dec 2026 15:34:27 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
+    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "pubDate": "Wed, 30 Dec 2026 15:32:19 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+    "link": "https://sspai.com/post/121770",
+    "summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文",
+    "pubDate": "Wed, 30 Dec 2026 15:00:00 +0800",
+    "source": "少数派",
+    "category": "tech-cn"
+  },
+  {
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "tech"
+  },
+  {
+    "title": "California will ring in the New Year with heavy rain and snow",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+    "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+    "pubDate": "Wed, 30 Dec 2026 14:57:31 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Debunking the cats vs. snakes response time myth",
+    "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 95 # Comments: 73",
+    "pubDate": "Wed, 30 Dec 2026 14:28:52 +0000",
+    "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Break or die",
+    "link": "https://fzakaria.com/2026/12/30/break-or-die",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 14:01:03 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
     "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
     "link": "https://sspai.com/post/121876",
     "summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文",
     "pubDate": "Wed, 30 Dec 2026 13:51:14 +0800",
     "source": "少数派",
     "category": "tech-cn"
+  },
+  {
+    "title": "Mum gives birth on Christmas Day for second year running",
+    "link": "https://www.bbc.co.uk/news/articles/ckn99v0r0z3go?at_medium=RSS&at_campaign=rss",
+    "summary": "A Stourport couple welcome their second Christmas Day baby boy in consecutive years.",
+    "pubDate": "Wed, 30 Dec 2026 13:32:16 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.",
+    "pubDate": "Wed, 30 Dec 2026 13:11:10 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+    "pubDate": "Wed, 30 Dec 2026 13:02:34 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+    "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+    "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+    "pubDate": "Wed, 30 Dec 2026 13:00:27 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+    "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "pubDate": "Wed, 30 Dec 2026 12:31:40 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+    "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+    "pubDate": "Wed, 30 Dec 2026 12:16:54 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+    "pubDate": "Wed, 30 Dec 2026 12:00:04 +0000",
+    "source": "Ars Technica",
+    "category": "tech"
+  },
+  {
+    "title": "Vikings lead thousands in torchlight procession through Edinburgh",
+    "link": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno?at_medium=RSS&at_campaign=rss",
+    "summary": "Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a \"river of fire\" through the city.",
+    "pubDate": "Wed, 30 Dec 2026 11:54:15 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "Fonts can do WHAT?",
+    "link": "https://techiavellian.com/fonts-can-do-what/",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 11:38:27 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+    "link": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 11:33:10 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+    "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+    "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+    "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+    "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+    "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting...",
+    "pubDate": "Wed, 30 Dec 2026 11:10:10 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Focal Diva Mezza Utopia Review: A Class of One",
+    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+    "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+    "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+    "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "The Year That MAHA Crashed and Burned",
+    "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+    "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+    "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Life on Mars could be hiding just millimeters beneath the surface",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+    "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+    "pubDate": "Wed, 30 Dec 2026 10:49:22 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+    "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+    "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+    "pubDate": "Wed, 30 Dec 2026 10:30:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+    "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+    "pubDate": "Wed, 30 Dec 2026 10:20:12 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "27 ways to change your life in 2027",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+    "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
+    "pubDate": "Wed, 30 Dec 2026 10:18:47 -0500",
+    "source": "NPR",
+    "category": "general"
   },
   {
     "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
@@ -16,6 +600,62 @@
     "category": "tech-cn"
   },
   {
+    "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+    "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+    "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+    "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000",
+    "source": "Wired",
+    "category": "tech"
+  },
+  {
+    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may b...",
+    "pubDate": "Wed, 30 Dec 2026 09:13:57 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+    "link": "https://tomekw.com/clojure-licensing-gaps/",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 09:06:20 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+    "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+    "pubDate": "Wed, 30 Dec 2026 08:40:21 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
+    "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+    "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+    "pubDate": "Wed, 30 Dec 2026 08:23:09 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "London meetup - 24th Jan 2027",
+    "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+    "summary": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD Date: Sunday 24th January 2027. Time: 2pm. Please do send me a direct message if you want to be added to the London Lobsters Signal group.",
+    "pubDate": "Wed, 30 Dec 2026 08:19:12 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+    "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are...",
+    "pubDate": "Wed, 30 Dec 2026 07:56:44 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
     "link": "https://sspai.com/post/121914",
     "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文",
@@ -24,11 +664,59 @@
     "category": "tech-cn"
   },
   {
+    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+    "pubDate": "Wed, 30 Dec 2026 07:46:19 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "pubDate": "Wed, 30 Dec 2026 07:19:32 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+    "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 07:00:26 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "In 2026, filmmaking turned to the artifice of storytelling",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+    "pubDate": "Wed, 30 Dec 2026 07:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How low should your blood pressure go? Researchers make the case for going lower",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+    "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the...",
+    "pubDate": "Wed, 30 Dec 2026 06:38:12 EST",
+    "source": "Science Daily",
+    "category": "science"
+  },
+  {
     "title": "Beating Neural Nets with Code",
     "link": "https://trinkle23897.github.io/beating-neural-nets/",
     "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 3 # Comments: 0",
     "pubDate": "Wed, 30 Dec 2026 06:35:19 +0000",
     "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+    "link": "https://kol-ot.org/en/",
+    "summary": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad. The main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combina...",
+    "pubDate": "Wed, 30 Dec 2026 06:10:24 -0600",
+    "source": "Lobsters",
     "category": "tech"
   },
   {
@@ -48,6 +736,30 @@
     "category": "general"
   },
   {
+    "title": "Upgrading SSH keys",
+    "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 06:03:40 -0600",
+    "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "Five moments that defined the U.S.-Cuba relationship",
+    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "pubDate": "Wed, 30 Dec 2026 05:45:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
+    "link": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
+    "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
+    "pubDate": "Wed, 30 Dec 2026 05:15:56 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
     "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
     "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
@@ -62,6 +774,22 @@
     "pubDate": "Wed, 30 Dec 2026 05:02:01 GMT",
     "source": "BBC News",
     "category": "general"
+  },
+  {
+    "title": "How the social safety net has shrunk under Trump",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+    "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+    "pubDate": "Wed, 30 Dec 2026 05:00:00 -0500",
+    "source": "NPR",
+    "category": "general"
+  },
+  {
+    "title": "The story of my reward check from Don Knuth",
+    "link": "https://mathstodon.xyz/@byorgey/117673139818437657",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 04:58:40 -0600",
+    "source": "Lobsters",
+    "category": "tech"
   },
   {
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -101,6 +829,14 @@
     "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 74 # Comments: 75",
     "pubDate": "Wed, 30 Dec 2026 02:47:06 +0000",
     "source": "Hacker News",
+    "category": "tech"
+  },
+  {
+    "title": "Why I love Julia",
+    "link": "https://blog.ofdisorder.de/blogs/006.html",
+    "summary": "Comments",
+    "pubDate": "Wed, 30 Dec 2026 02:26:57 -0600",
+    "source": "Lobsters",
     "category": "tech"
   },
   {
@@ -188,6 +924,14 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
     "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
     "pubDate": "Tue, 29 Dec 2026 23:12:26 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "A story of joy, release and love in the face of Parkinson's disease",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0033ncc?at_mid=xQVOBCphVa&at_campaign=Onwards_and_Sideways&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033ncc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Onwards_and_Sideways&at_bbc_team=BBC",
+    "summary": "Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s",
+    "pubDate": "Tue, 29 Dec 2026 22:51:30 GMT",
     "source": "BBC News",
     "category": "general"
   },
@@ -405,6 +1149,78 @@
     "summary": "Comments",
     "pubDate": "Tue, 29 Dec 2026 15:27:00 -0600",
     "source": "Lobsters",
+    "category": "tech"
+  },
+  {
+    "title": "A fairy-tale comedy about a troll, a ghost and a witch",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0033nbk?at_mid=iIwb7QukPi&at_campaign=The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Baddies&at_bbc_team=BBC",
+    "summary": "They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right",
+    "pubDate": "Fri, 25 Dec 2026 15:36:40 GMT",
+    "source": "BBC News",
+    "category": "general"
+  },
+  {
+    "title": "The EPA won’t pull the plug on its online archive just yet",
+    "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire...",
+    "pubDate": "2026-12-30T17:59:07-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determ...",
+    "pubDate": "2026-12-30T13:25:25-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 3...",
+    "pubDate": "2026-12-30T10:23:46-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the ext...",
+    "pubDate": "2026-12-30T09:28:47-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much ...",
+    "pubDate": "2026-12-30T09:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, ...",
+    "pubDate": "2026-12-30T08:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "The year AI hacked it all",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline o...",
+    "pubDate": "2026-12-30T07:00:00-05:00",
+    "source": "The Verge",
+    "category": "tech"
+  },
+  {
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on Januar...",
+    "pubDate": "2026-12-30T06:00:48-05:00",
+    "source": "The Verge",
     "category": "tech"
   },
   {
